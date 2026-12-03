@@ -1,5 +1,5 @@
 ### 🔍 AI 根因診斷
-在處理批次頻道摘要（BatchChannelPreviews）的回傳結果時，程式碼直接使用迴圈 `for item in batch_res.items:`。當 `batch_res` 因某種原因（例如 Pydantic 解析異常或模型回傳結構不完全符合）回傳 `None` 時，存取 `.items` 屬性會引發 'NoneType' object has not attribute 'items'，或者在後續從 `batch_res.items` 取回的 `item` 為空時導致 `item.video_id` 引發 'NoneType' object is not subscriptable / not accessible。此外，`call_gemini_smart` 回傳時若未正確驗證，也可能導致呼叫端接收到 None 物件。
+在 main.py 處理 Gemini API 回傳結果時，`call_gemini_smart` 可能會因為模型內容解析失敗回傳 `None`，但在後續的程式碼中直接調用了 `getattr(batch_res, 'items', None)`，而當 `batch_res` 為 `None` 時，嘗試对其進行屬性存取或迴圈迭代將引發 AttributeError，但在部分 Python 版本或結構中未妥善防禦 `NoneType` 導致 TypeError: 'NoneType' object is not subscriptable 或屬性錯誤。更明確地說，當 `call_gemini_smart` 回傳 `None`，或當雷達審閱的 `review` 回傳 `None` 時，若直接進行 `review.score` 等屬性調用便會觸發 `NoneType` 錯誤。
 
 ### 🛠️ 修復策略
-在 main.py 的批次處理與雷達審閱迴圈中，加入對 `batch_res` 與 `review` 的型態檢查與防禦性編碼（確認 `batch_res` 不為 None 且具備 `items` 屬性才進行走訪；確保每次取得的 `item` 或 `review` 不為 None），避免因為 None 物件呼叫屬性而導致主流程崩潰。
+在調用 `call_gemini_smart` 後，必須全面增加對回傳結果（如 `batch_res` 和 `review`）的 `None` 檢查與防禦性編程。確保在進行任何屬性存取或迭代前，該物件確實存在且不為 `None`。
