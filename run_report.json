@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-05T13:09:45.407890+00:00",
+  "run_at": "2026-12-06T13:09:27.765729+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,37 +8,27 @@
   ],
   "channel_pushed": [
     {
-      "author": "料理123",
-      "title": "不到三千搞定除夕圍爐！ | 省錢又超體面的圍爐神隊友來了！【型男大主廚 2027 羊羊得意年菜組】",
-      "note": "過年省錢準備年菜參考"
-    },
-    {
-      "author": "山步五時",
-      "title": "最完整富士山攻略！富士五湖全景點一次看｜河口湖交通、秘境推薦、避雷指南｜山步五時VLOG",
-      "note": "日本富士山旅遊排行程必看"
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "【ITTF混合團體世界盃】排名賽台灣8：5勝香港 本屆賽會獲第七名/愛爾達電視20261206",
+      "note": "精彩刺激的桌球團體對決防雷看點"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "淺淺感受一下莎莎的霸氣 孫穎莎三局全拿為中國關門｜2026 ITTF混團世界盃 四強 中國VS德國 第3點女單",
-      "note": "看球星精彩好球與霸氣表現"
-    },
-    {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【棒球冬盟】石梓霖五局好投 台灣海洋4：1勝日本社會人 勇闖冠軍戰/愛爾達電視20261205",
-      "note": "棒球賽事精彩好投精華"
+      "title": "黃愉偼/葉伊恬 VS 麥明芯/吳詠琳｜2026 ITTF混團世界盃 7-8排名賽 台灣VS香港 第5點女雙",
+      "note": "關鍵第五點女雙激戰過程精華"
     },
     {
       "author": "NBA",
-      "title": "EXTENDED: SPURS at MAVERICKS | EMIRATES NBA CUP 🏆 | FULL GAME HIGHLIGHTS | December 4, 2026",
-      "note": "NBA球迷賽事精華回顧"
+      "title": "NBA's Nightly Recap | December 5, 2026",
+      "note": "球迷必看的當日戰況全紀錄"
     },
     {
       "author": "NBA",
-      "title": "NBA's Top 10 Plays of the Night | December 4, 2026",
-      "note": "NBA一日好球快看"
+      "title": "NBA's Top 5 Plays of the Night | December 5, 2026",
+      "note": "零負擔快速品味本日最佳好球"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 2,
+  "radar_filtered_out": 0,
   "error_count": 0
 }
