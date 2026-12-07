@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-06T13:09:27.765729+00:00",
+  "run_at": "2026-12-07T14:57:52.380465+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,24 +8,39 @@
   ],
   "channel_pushed": [
     {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【ITTF混合團體世界盃】排名賽台灣8：5勝香港 本屆賽會獲第七名/愛爾達電視20261206",
-      "note": "精彩刺激的桌球團體對決防雷看點"
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】梅花肉也能這麼做【醬油蒜苗肉】！#梅花肉 #蒜苗 #下飯 #阿慶師 #台語",
+      "note": "適合配飯的家常快手菜"
+    },
+    {
+      "author": "料理123",
+      "title": "糯米椒炒五花肉 | 焦香脆口超下飯！【料理123】",
+      "note": "白飯殺手必學下飯菜"
+    },
+    {
+      "author": "小象愛出門",
+      "title": "住進哈比人家！一晚 4000 值得嗎？一晚全實測！孕婦半夜上廁所超崩潰？自己生火烤披薩＋必吃在地速食！",
+      "note": "週末療癒旅遊與異國美食開箱"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "黃愉偼/葉伊恬 VS 麥明芯/吳詠琳｜2026 ITTF混團世界盃 7-8排名賽 台灣VS香港 第5點女雙",
-      "note": "關鍵第五點女雙激戰過程精華"
+      "title": "【MLB】道奇本季最遠五轟 大谷翔平一人包兩轟/愛爾達電視20261207",
+      "note": "重溫巨砲轟炸快感的棒球精華"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "【MLB】兩千勝教頭當選！波奇、貝克全票進名入堂/愛爾達電視20261207",
+      "note": "棒球歷史上的名人堂榮耀時刻"
     },
     {
       "author": "NBA",
-      "title": "NBA's Nightly Recap | December 5, 2026",
-      "note": "球迷必看的當日戰況全紀錄"
+      "title": "Larry Bird’s LEGENDARY 60-PT Performance ☘️ | NBA Classic Game",
+      "note": "經典球星傳奇神級表現回顧"
     },
     {
       "author": "NBA",
-      "title": "NBA's Top 5 Plays of the Night | December 5, 2026",
-      "note": "零負擔快速品味本日最佳好球"
+      "title": "NBA's Nightly Recap | December 6, 2026",
+      "note": "球迷必看的NBA每日戰況總結"
     }
   ],
   "radar_pushed": [],
