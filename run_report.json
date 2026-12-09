@@ -1,48 +1,12 @@
 {
-  "run_at": "2026-12-08T15:21:11.413129+00:00",
+  "run_at": "2026-12-09T17:47:05.229867+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
     "旅遊真台灣",
     "安啾咪"
   ],
-  "channel_pushed": [
-    {
-      "author": "阿慶師",
-      "title": "【電鍋蒸菜料理系列】家裡有電鍋一定要學！不用顧火、不怕油煙，簡單蒸出好味道！｜阿慶師",
-      "note": "主婦必學的省時電鍋料理指南"
-    },
-    {
-      "author": "料理123",
-      "title": "別再為年夜飯煩惱 | 型男大主廚年菜不用3千，六道澎湃年菜輕鬆上桌【料理123】",
-      "note": "小資家庭的年菜備料救星"
-    },
-    {
-      "author": "料理123",
-      "title": "主廚陪你過好年！粉絲限定折扣",
-      "note": "主廚陪你輕鬆準備年菜"
-    },
-    {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【MLB】老虎本季最遠五轟 李灝宇第一名寫紀錄！/愛爾達電視20261208",
-      "note": "台灣英雄李灝宇的長打紀錄回顧"
-    },
-    {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【MLB】道奇隊最速擊球榜 大谷翔平五名全包下!/愛爾達電視20261208",
-      "note": "大谷翔平的極速擊球怪力展示"
-    },
-    {
-      "author": "NBA",
-      "title": "NBA's Nightly Recap | December 7, 2026",
-      "note": "NBA每日賽況與精彩好球總匯"
-    },
-    {
-      "author": "NBA",
-      "title": "EXTENDED: HORNETS at RAPTORS | FULL GAME HIGHLIGHTS | December 7, 2026",
-      "note": "黃蜂對暴龍全場精彩對決"
-    }
-  ],
+  "channel_pushed": [],
   "radar_pushed": [],
   "radar_filtered_out": 0,
   "error_count": 0
