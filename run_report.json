@@ -1,12 +1,53 @@
 {
-  "run_at": "2026-12-09T17:47:05.229867+00:00",
+  "run_at": "2026-12-10T19:27:17.963356+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
     "旅遊真台灣",
     "安啾咪"
   ],
-  "channel_pushed": [],
+  "channel_pushed": [
+    {
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】不加雞蛋更好吃【炒菜飯】！#菜飯 #鍋巴 #培根 #阿慶師 #台語",
+      "note": "週末在家輕鬆下廚的好選擇"
+    },
+    {
+      "author": "料理123",
+      "title": "古早味醬油蔥花蛋 | 餐廳不說的美味秘訣 ！#家常菜#餐廳菜#蛋料理",
+      "note": "簡單家常菜升級餐廳美味的秘訣"
+    },
+    {
+      "author": "料理123",
+      "title": "檸香芥末豬排 | 清爽解膩下飯菜！美味不嗆辣【料理123】",
+      "note": "清爽開胃的下飯菜料理參考"
+    },
+    {
+      "author": "山步五時",
+      "title": "#旅行日記 P人必看的自由行玩法👻",
+      "note": "輕鬆無壓力的海外旅遊靈感"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "怪物新人再刷新生涯最佳 日本島田麻央短曲排名第一 | 2026-27 ISU花式滑冰大獎賽 總決賽",
+      "note": "見證花滑新星崛起的美麗短曲"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "Quad God回歸！美國Ilia Malinin開場組合跳再現招牌動作 | 2026-27 ISU花式滑冰大獎賽 總決賽",
+      "note": "欣賞頂尖男子花滑的極致難度挑戰"
+    },
+    {
+      "author": "NBA",
+      "title": "NBA Storylines From the First Quarter You Might’ve Missed",
+      "note": "賽季初期的深度戰況分析"
+    },
+    {
+      "author": "NBA",
+      "title": "The Celtics & Spurs’ Road to the Emirates NBA Cup Championship 🏆",
+      "note": "NBA盃精彩晉級戰況全記錄"
+    }
+  ],
   "radar_pushed": [],
   "radar_filtered_out": 0,
   "error_count": 0
