@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T20:39:20.311050+00:00",
+  "run_at": "2026-12-12T19:27:04.713586+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,42 +8,43 @@
   ],
   "channel_pushed": [
     {
-      "author": "阿慶師",
-      "title": "這集單純記錄料理分享，這美麗山城很少人聽過，但它的鴨米花卻響譽全台！｜阿慶師",
-      "note": "週末備料與特色料理靈感參考"
-    },
-    {
       "author": "料理123",
-      "title": "香芋排骨煲 | 芋頭鬆軟！排骨Q彈【料理123】",
-      "note": "適合配飯的家常菜指南"
+      "title": "冷滷油雞腿 | 皮不破肉超嫩秘訣！",
+      "note": "週末備料與加菜參考"
     },
     {
-      "author": "山步五時",
-      "title": "東南亞度假首選！一集看完峇里島五天四夜行程｜東南旅遊 X 交通、景點、美食懶人包｜山步五時VLOG",
-      "note": "峇里島五天四夜度假與旅遊攻略"
-    },
-    {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【BWF年終賽】台灣組合強勢出擊 葉詹配.許林配年終賽完美收官/愛爾達電視20261211",
-      "note": "羽球賽事精采防劇透戰術分析"
+      "author": "小象愛出門",
+      "title": "Baby Shower 大家給寶寶的祝福",
+      "note": "溫馨生活日常記錄"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【BWF年終賽】台灣男單第一人！ 小天三度晉年終賽四強/愛爾達電視20261211",
-      "note": "台灣羽球一哥的精彩戰局"
+      "title": "半世紀經典蛻變 富士山馬迎全球跑者/愛爾達電視20261212新聞",
+      "note": "運動賽事與國際跑旅資訊"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "【WTT總決賽】小林、怡靜混雙銀恨 仍為台灣締造紀錄 /愛爾達電視20261212",
+      "note": "絕對防劇透的精彩桌球賽事回顧"
     },
     {
       "author": "NBA",
-      "title": "The 2025 Emirates NBA Cup Championship 🏆 | Full Game",
-      "note": "NBA頂級決賽高強度對抗"
+      "title": "The Jazz bench could not contain their excitement 🔥",
+      "note": "NBA 球場熱血花絮"
     },
     {
       "author": "NBA",
-      "title": "How many mini basketballs are in the NBA Cup? 👀 🏆 The Celtics & Spurs make their best guesses!",
-      "note": "球星趣味花絮休閒看點"
+      "title": "PG’s teammates were hyped for him after winning the Emirates NBA Cup championship 🏆",
+      "note": "NBA 總冠軍賽後花絮"
     }
   ],
-  "radar_pushed": [],
-  "radar_filtered_out": 0,
+  "radar_pushed": [
+    {
+      "tag": "花蓮情報",
+      "title": "花蓮5天4夜露營車泊0元【免預約，24小時免費淋浴還有電熱水器】花蓮太魯閣｜合流露營區｜布洛灣吊橋｜錐鹿古道｜Stories of Taiwan《憂娘駕駛Outdoor》",
+      "score": 5
+    }
+  ],
+  "radar_filtered_out": 1,
   "error_count": 0
 }
