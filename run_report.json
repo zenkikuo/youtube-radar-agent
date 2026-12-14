@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-13T18:57:04.696180+00:00",
+  "run_at": "2026-12-14T20:38:37.069350+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,37 +8,47 @@
   ],
   "channel_pushed": [
     {
-      "author": "壹加壹",
-      "title": "這台還算是運動相機嗎？？Ace Pro3 ​#insta360",
-      "note": "科技控與Vlogger選機參考"
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】年菜料理這樣做【碳烤肋排】！#年菜 #肋排 #創意 #阿慶師 #台語",
+      "note": "週末在家動手做創意年菜料理的絕佳參考"
+    },
+    {
+      "author": "料理123",
+      "title": "明太子味噌烏龍麵 | 濃郁美味！一鍋到底炒出日式風味【料理123】",
+      "note": "簡單快速又能享受日式風味的美味宵夜"
+    },
+    {
+      "author": "小象愛出門",
+      "title": "世界遺產竟然免費？開進北愛爾蘭絕美海岸公路！孕婦自駕探險",
+      "note": "適合熱愛自駕與世界遺產風景的旅遊靈感"
     },
     {
       "author": "山步五時",
-      "title": "#旅行日記 峇里島五天四夜渡假行程😎",
-      "note": "週末渡假與海島旅遊規劃參考"
+      "title": "#旅行日記 成為旅遊管理大師的第一步！",
+      "note": "實用旅遊理財與換匯App推薦"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "Hugo CALDERANO VS 戶上隼輔｜2026 WTT總決賽 男單決賽",
-      "note": "頂尖桌球對決與球星精彩好球"
+      "title": "HBL複賽雙強出擊 南山、南湖大勝開張！/愛爾達電視20261214",
+      "note": "HBL高中籃球聯賽複賽精彩戰況解析"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "富士山馬拉松盛大登場 台灣跑者熱情參與/愛爾達電視20261213新聞",
-      "note": "路跑賽事報導與海外馬拉松動態"
+      "title": "【MLB】老虎簽金手套工具人 鄭宗哲DFA後危機/愛爾達電視20261214",
+      "note": "關注台灣旅美球員最新動態與陣容競爭分析"
     },
     {
       "author": "NBA",
-      "title": "Steph on him & LeBron being born at the same hospital in Akron, Ohio 😂",
-      "note": "球星花絮與趣味訪談"
+      "title": "Steph Breaks Down Passing Ray Allen for FIRST ALL-TIME in MADE THREES 💯",
+      "note": "籃球迷必看的歷史級三分球紀錄致敬特輯"
     },
     {
       "author": "NBA",
-      "title": "NBA's Nightly Recap | December 12, 2026",
-      "note": "球迷快速掌握每日戰況"
+      "title": "The WILDEST ENDINGS of Week 8 | 2025-26 NBA Season",
+      "note": "NBA單週最瘋狂的絕殺與逆轉高潮集錦"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 1,
+  "radar_filtered_out": 0,
   "error_count": 0
 }
