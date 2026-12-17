@@ -1,12 +1,48 @@
 {
-  "run_at": "2026-12-16T15:15:08.627197+00:00",
+  "run_at": "2026-12-17T10:52:23.275500+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
     "旅遊真台灣",
     "安啾咪"
   ],
-  "channel_pushed": [],
+  "channel_pushed": [
+    {
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】煮好湯並不難【香蔥啤酒雞】！#文昌雞 #啤酒 #雞湯 #阿慶師 #台語",
+      "note": "適合天氣微涼時享用的暖心雞湯"
+    },
+    {
+      "author": "料理123",
+      "title": "紅油蝦扯麵 | 免揉麵零失敗！水餃皮變身美味料理【料理123】",
+      "note": "三步驟快速上桌的創意家常麵食"
+    },
+    {
+      "author": "小象愛出門",
+      "title": "天底下老公是不是都一樣的🫪",
+      "note": "適合週末放鬆療癒的夫妻日常"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "張弘揚單場狂飆43分、外帶6記三分 率三重扳倒錦和搶下關鍵一勝 | 2026 HBL高中籃球甲級聯賽 男生複賽",
+      "note": "HBL精彩個人飆分秀與關鍵戰況分析"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "關鍵判罰！大覺得這球防守有犯規嗎？| 2026 NBA美國職籃",
+      "note": "NBA賽事關鍵爭議判罰討論"
+    },
+    {
+      "author": "NBA",
+      "title": "NBA's Nightly Recap | December 16, 2026",
+      "note": "球迷必看的NBA每日賽事精華總結"
+    },
+    {
+      "author": "NBA",
+      "title": "Count the Wemby blocks 👽",
+      "note": "欣賞精彩防守火鍋特輯"
+    }
+  ],
   "radar_pushed": [],
   "radar_filtered_out": 0,
   "error_count": 0
