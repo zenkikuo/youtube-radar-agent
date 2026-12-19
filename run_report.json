@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-18T17:36:20.963257+00:00",
+  "run_at": "2026-12-19T09:56:37.912906+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,19 +8,29 @@
   ],
   "channel_pushed": [
     {
-      "author": "山步五時",
-      "title": "在日本竟然遇到這種事？！連日本人都不敢相信！日本旅行最荒謬事件TOP3｜山步五時來聊天 EP.01",
-      "note": "適合通勤時放鬆收聽的日本旅遊趣事分享"
+      "author": "融融歷險記Ben's Adventure",
+      "title": "【美國】林肯紀念堂底下竟然藏著巨大神秘空間？2026年才正式開放！？探索你不知道的美國首都華盛頓DC！ Washington DC Vlog Eng Sub EP1",
+      "note": "美國首都華盛頓DC深度旅遊與航空新航線開箱"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "2026WTT總決賽回顧 台灣混雙林鄭配奪下亞軍/愛爾達電視20261218",
-      "note": "桌球迷必看台灣好手精彩國際賽事回顧"
+      "title": "文達布萊梅遭完封 拜仁全取三分排第二/愛爾達電視20261219",
+      "note": "德甲豪門對決，鎖定球星精彩進攻亮點"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【HBL】綠色神盾松山退彰縣成功 分組第一晉級八強/愛爾達電視20261218",
-      "note": "熱血高中籃球聯賽戰況與球星表現解析"
+      "title": "【HBL】苗商80：60退南山 預賽第二階段開胡/愛爾達電視20261219",
+      "note": "HBL青年學子熱血籃球對決"
+    },
+    {
+      "author": "NBA",
+      "title": "NBA's Nightly Recap | December 18, 2026",
+      "note": "NBA每日賽事精華全記錄"
+    },
+    {
+      "author": "NBA",
+      "title": "NBA's Top 10 Plays of the Night | December 18, 2026",
+      "note": "NBA每日十大好球精彩特輯"
     }
   ],
   "radar_pushed": [],
