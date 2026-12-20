@@ -1,12 +1,33 @@
 {
-  "run_at": "2026-12-20T10:00:04.015812+00:00",
+  "run_at": "2026-12-20T17:06:41.006022+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
     "旅遊真台灣",
     "安啾咪"
   ],
-  "channel_pushed": [],
+  "channel_pushed": [
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "【HBL】北一女20分差退南山 預賽豪取五連勝/愛爾達電視20261220",
+      "note": "HBL精彩球賽戰況分析"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "全票通過進名人堂！ 貝克、波奇傳奇獲肯定/愛爾達電視20261220",
+      "note": "棒球傳奇教練入主名人堂焦點"
+    },
+    {
+      "author": "NBA",
+      "title": "A winning tradition built on more than luck",
+      "note": "塞爾提克球衣與冠軍傳統特輯"
+    },
+    {
+      "author": "NBA",
+      "title": "The sweetest gift for his teacher 🥹 (Via @ Malik.wimberly)",
+      "note": "溫馨感人的校園日常短片"
+    }
+  ],
   "radar_pushed": [],
   "radar_filtered_out": 0,
   "error_count": 0
