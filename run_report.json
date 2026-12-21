@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-20T17:06:41.006022+00:00",
+  "run_at": "2026-12-21T20:58:24.268946+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,27 +8,47 @@
   ],
   "channel_pushed": [
     {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【HBL】北一女20分差退南山 預賽豪取五連勝/愛爾達電視20261220",
-      "note": "HBL精彩球賽戰況分析"
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】醉蝦創意吃法！#蝦子 #創意 #年菜 #阿慶師 #台語",
+      "note": "週末煮年菜靈感參考"
+    },
+    {
+      "author": "料理123",
+      "title": "麻油腰花 | 煮出腰花脆嫩麻油不苦小撇步！【料理123】",
+      "note": "冬令進補暖心推薦"
+    },
+    {
+      "author": "小象愛出門",
+      "title": "泰國蘇梅島｜五日機車環島全攻略！Babymoon！入住大象飯店？無邊際泳池和大象零距離",
+      "note": "海島度假放鬆攻略"
+    },
+    {
+      "author": "山步五時",
+      "title": "#峇里島 #飯店推薦 解鎖人生住宿清單！雨林秘境天堂",
+      "note": "奢華旅遊住宿指南"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "全票通過進名人堂！ 貝克、波奇傳奇獲肯定/愛爾達電視20261220",
-      "note": "棒球傳奇教練入主名人堂焦點"
+      "title": "【HBL】永仁連克上屆冠亞軍 終結北一女五連勝/愛爾達電視20261221",
+      "note": "HBL精彩強強對決"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "【HBL】決勝節狂轟31分無用 普門預賽吞四連敗/愛爾達電視20261221",
+      "note": "HBL末節逆襲看點"
     },
     {
       "author": "NBA",
-      "title": "A winning tradition built on more than luck",
-      "note": "塞爾提克球衣與冠軍傳統特輯"
+      "title": "Greatness is measured under the brightest lights 🟣 🟡",
+      "note": "NBA球星精華特輯"
     },
     {
       "author": "NBA",
-      "title": "The sweetest gift for his teacher 🥹 (Via @ Malik.wimberly)",
-      "note": "溫馨感人的校園日常短片"
+      "title": "The Night Cooper Flagg Became the Youngest 50-Point Scorer in NBA History",
+      "note": "NBA歷史紀錄回顧"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 0,
+  "radar_filtered_out": 2,
   "error_count": 0
 }
