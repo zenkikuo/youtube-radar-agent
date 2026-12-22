@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T11:16:04.428201+00:00",
+  "run_at": "2026-12-22T19:03:04.429731+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,32 +8,27 @@
   ],
   "channel_pushed": [
     {
-      "author": "阿慶師",
-      "title": "今年冬至湯圓換個吃法~取代傳統油蔥酥口味，甜的、鹹的、還有你沒想過的！｜阿慶師",
-      "note": "冬至湯圓創意吃法指南，學會三種不同口味與烹調技巧溫暖過冬。"
+      "author": "料理123",
+      "title": "豆瓣燒豆腐【料理123】",
+      "note": "適合配飯"
     },
     {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "陳晨威想續留桃猿 提前與球團談合約/愛爾達電視20261222",
-      "note": "職棒球星合約動向解析，關注明星外野手陳晨威的續約進度。"
-    },
-    {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【南湖挑戰八強】南湖「三林」合攻49分 率隊晉級八強外卡戰│愛爾達電視20261222",
-      "note": "HBL高中籃球精彩回顧，看南湖三林合力飆分搶進外卡戰。"
+      "author": "小象愛出門",
+      "title": "這真的是我喝過最便宜、最好喝的高蛋白🔥",
+      "note": "健身減脂參考"
     },
     {
       "author": "NBA",
-      "title": "NBA's Top 10 Plays of the Night | December 21, 2026",
-      "note": "NBA每日10大好球，零秒快速欣賞當日最精彩的灌籃與美技。"
+      "title": "Cookies are ready for Santa! 🍪 (via faithhoops24/IG)",
+      "note": "球迷輕鬆看"
     },
     {
       "author": "NBA",
-      "title": "NBA's Nightly Recap | December 21, 2026",
-      "note": "NBA每日賽事總回顧，適合球迷快速掌握當日戰況與戰績排名。"
+      "title": "Julius Randle wanted to help Kemba Walker secure a triple-double on Christmas in 2021 😂",
+      "note": "球星趣味回顧"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 1,
+  "radar_filtered_out": 0,
   "error_count": 0
 }
