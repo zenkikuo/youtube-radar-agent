@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-21T20:58:24.268946+00:00",
+  "run_at": "2026-12-22T11:16:04.428201+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -9,46 +9,31 @@
   "channel_pushed": [
     {
       "author": "阿慶師",
-      "title": "【甘丹慶菜喇】醉蝦創意吃法！#蝦子 #創意 #年菜 #阿慶師 #台語",
-      "note": "週末煮年菜靈感參考"
-    },
-    {
-      "author": "料理123",
-      "title": "麻油腰花 | 煮出腰花脆嫩麻油不苦小撇步！【料理123】",
-      "note": "冬令進補暖心推薦"
-    },
-    {
-      "author": "小象愛出門",
-      "title": "泰國蘇梅島｜五日機車環島全攻略！Babymoon！入住大象飯店？無邊際泳池和大象零距離",
-      "note": "海島度假放鬆攻略"
-    },
-    {
-      "author": "山步五時",
-      "title": "#峇里島 #飯店推薦 解鎖人生住宿清單！雨林秘境天堂",
-      "note": "奢華旅遊住宿指南"
+      "title": "今年冬至湯圓換個吃法~取代傳統油蔥酥口味，甜的、鹹的、還有你沒想過的！｜阿慶師",
+      "note": "冬至湯圓創意吃法指南，學會三種不同口味與烹調技巧溫暖過冬。"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【HBL】永仁連克上屆冠亞軍 終結北一女五連勝/愛爾達電視20261221",
-      "note": "HBL精彩強強對決"
+      "title": "陳晨威想續留桃猿 提前與球團談合約/愛爾達電視20261222",
+      "note": "職棒球星合約動向解析，關注明星外野手陳晨威的續約進度。"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【HBL】決勝節狂轟31分無用 普門預賽吞四連敗/愛爾達電視20261221",
-      "note": "HBL末節逆襲看點"
+      "title": "【南湖挑戰八強】南湖「三林」合攻49分 率隊晉級八強外卡戰│愛爾達電視20261222",
+      "note": "HBL高中籃球精彩回顧，看南湖三林合力飆分搶進外卡戰。"
     },
     {
       "author": "NBA",
-      "title": "Greatness is measured under the brightest lights 🟣 🟡",
-      "note": "NBA球星精華特輯"
+      "title": "NBA's Top 10 Plays of the Night | December 21, 2026",
+      "note": "NBA每日10大好球，零秒快速欣賞當日最精彩的灌籃與美技。"
     },
     {
       "author": "NBA",
-      "title": "The Night Cooper Flagg Became the Youngest 50-Point Scorer in NBA History",
-      "note": "NBA歷史紀錄回顧"
+      "title": "NBA's Nightly Recap | December 21, 2026",
+      "note": "NBA每日賽事總回顧，適合球迷快速掌握當日戰況與戰績排名。"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 2,
+  "radar_filtered_out": 1,
   "error_count": 0
 }
