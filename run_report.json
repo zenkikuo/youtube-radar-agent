@@ -1,13 +1,54 @@
 {
-  "run_at": "2026-12-23T11:19:51.072195+00:00",
+  "run_at": "2026-12-24T18:35:29.816026+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
     "旅遊真台灣",
     "安啾咪"
   ],
-  "channel_pushed": [],
+  "channel_pushed": [
+    {
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】不麻煩的一鍋料理【燉白菜】！#一鍋料理 #白菜 #便當菜 #阿慶師 #台語",
+      "note": "適合配飯"
+    },
+    {
+      "author": "阿慶師",
+      "title": "冬天就是要吃蘿蔔！別只會煮湯，搭配這三樣爆香料，煮出令人懷念的古早味！｜阿慶師",
+      "note": "週末備料參考"
+    },
+    {
+      "author": "料理123",
+      "title": "型男主廚的聖誕交換禮物(上)！結果抽到「這件東西」讓他當場懷疑人生？🎄🎁【料理123】",
+      "note": "適合配飯"
+    },
+    {
+      "author": "料理123",
+      "title": "起司麻糬球 | 免久揉免打發！15分鐘快速出爐【料理123】",
+      "note": "週末備料參考"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "2027WTT上海開戰 台灣四位選手出賽/愛爾達電視20261224",
+      "note": "戰術分析"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "首度「聖誕大戰」拳擊女王陳念琴備戰奧運/愛爾達電視20261224",
+      "note": "戰術分析"
+    },
+    {
+      "author": "NBA",
+      "title": "Cooper Flagg rises into the top five of Shaun Powell’s Kia NBA MVP Ladder!",
+      "note": "戰術分析"
+    },
+    {
+      "author": "NBA",
+      "title": "He couldn’t believe his uncle got him Spurs tickets for Christmas! 🥲🎄 (via getevenwithsteven/TT)",
+      "note": "適合配飯"
+    }
+  ],
   "radar_pushed": [],
-  "radar_filtered_out": 0,
+  "radar_filtered_out": 2,
   "error_count": 0
 }
