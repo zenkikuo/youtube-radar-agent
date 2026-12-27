@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T11:01:57.842331+00:00",
+  "run_at": "2026-12-27T17:56:36.064968+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,32 +8,22 @@
   ],
   "channel_pushed": [
     {
-      "author": "融融歷險記Ben's Adventure",
-      "title": "【美國】竟然真的可以進去！？開箱白宮橢圓辦公室！美金原來是這樣製造出來的！",
-      "note": "美國首都華盛頓深度旅遊開箱"
-    },
-    {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【CPBL】台鋼雄鷹凌晨補強 網羅阿部翔太加盟/愛爾達電視20261227新聞",
-      "note": "中華職棒補強動態快報"
-    },
-    {
-      "author": "愛爾達體育家族 ELTA Sports",
-      "title": "臺日高中棒球交流賽 平鎮拿下神奈川/愛爾達電視20261227",
-      "note": "台日青棒交流賽精華"
+      "title": "【桌球】2026收穫豐富 林昀儒展望新賽季/愛爾達電視20261227",
+      "note": "球星賽季回顧與未來展望分析"
     },
     {
       "author": "NBA",
-      "title": "THIS COOPER UP & UNDER during his 41-pt night was tough",
-      "note": "球星個人飆分精華"
+      "title": "Cooper Flagg Pays Homage to Kyrie Irving With Smooth Reverse Layup and Signature Celebration 👀",
+      "note": "球星精彩好球精華"
     },
     {
       "author": "NBA",
-      "title": "NBA's Nightly Recap | December 26, 2026",
-      "note": "NBA每日賽事總回顧"
+      "title": "Luka Dončić’s UNBELIEVABLE 60-21-10 Comeback vs. Knicks (EXTENDED HIGHLIGHTS) | December 27, 2022",
+      "note": "歷史級個人英雄主義比賽重溫"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 0,
+  "radar_filtered_out": 1,
   "error_count": 0
 }
