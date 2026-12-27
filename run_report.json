@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-26T10:53:17.254566+00:00",
+  "run_at": "2026-12-27T11:01:57.842331+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,47 +8,32 @@
   ],
   "channel_pushed": [
     {
-      "author": "料理123",
-      "title": "型男主廚的聖誕交換禮物(下)！🎄🎁【料理123】",
-      "note": "適合輕鬆笑一笑的節慶娛樂片"
-    },
-    {
-      "author": "料理123",
-      "title": "糖醋里肌 | 抓準三重點！下飯菜輕鬆上桌【料理123】",
-      "note": "週末在家備料的下飯菜參考"
-    },
-    {
-      "author": "小象愛出門",
-      "title": "人生第二次做薑餅屋 🏠🎅🏻🍪",
-      "note": "充滿過節氣氛的生活Vlog"
-    },
-    {
-      "author": "山步五時",
-      "title": "全日本第一原來都在這裡！名古屋出發三重縣四天三夜行程｜松阪牛、鳥羽水族館、伊勢神宮 ｜山步五時VLOG",
-      "note": "日本自由行與私房景點攻略"
+      "author": "融融歷險記Ben's Adventure",
+      "title": "【美國】竟然真的可以進去！？開箱白宮橢圓辦公室！美金原來是這樣製造出來的！",
+      "note": "美國首都華盛頓深度旅遊開箱"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【臺日交流】黃世堯開轟搶勝 小林鉄三郎完投敗 / 愛爾達電視20261226",
-      "note": "熱血沸騰的棒球賽事精華"
+      "title": "【CPBL】台鋼雄鷹凌晨補強 網羅阿部翔太加盟/愛爾達電視20261227新聞",
+      "note": "中華職棒補強動態快報"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【等一通電話】旅美小聯盟台將年度回顧 林昱珉挑戰大聯盟差一步│愛爾達電視20261226",
-      "note": "旅美球星年度表現追蹤"
+      "title": "臺日高中棒球交流賽 平鎮拿下神奈川/愛爾達電視20261227",
+      "note": "台日青棒交流賽精華"
     },
     {
       "author": "NBA",
-      "title": "NBA's Nightly Recap | December 25, 2026",
-      "note": "NBA球迷必看的賽事總結"
+      "title": "THIS COOPER UP & UNDER during his 41-pt night was tough",
+      "note": "球星個人飆分精華"
     },
     {
       "author": "NBA",
-      "title": "NBA's Top 10 Plays of the Night | December 25, 2026",
-      "note": "十分鐘看完本日神仙打架"
+      "title": "NBA's Nightly Recap | December 26, 2026",
+      "note": "NBA每日賽事總回顧"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 2,
+  "radar_filtered_out": 0,
   "error_count": 0
 }
