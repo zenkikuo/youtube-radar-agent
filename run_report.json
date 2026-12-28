@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T17:56:36.064968+00:00",
+  "run_at": "2026-12-28T12:55:45.792686+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -8,22 +8,47 @@
   ],
   "channel_pushed": [
     {
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】不用殺青的【醃蘿蔔】！#蘿蔔 #醃蘿蔔 #冬天 #阿慶師 #台語",
+      "note": "週末備料參考"
+    },
+    {
+      "author": "料理123",
+      "title": "蒜香風味淡菜 | 一鍋到底！鹹香有層次【料理123】",
+      "note": "適合配飯與週末小酌"
+    },
+    {
+      "author": "小象愛出門",
+      "title": "不要懷疑巨蟹女會煮飯的能力🫪",
+      "note": "年菜採購參考"
+    },
+    {
+      "author": "小象愛出門",
+      "title": "一晚8000的大象渡假村值得嗎？",
+      "note": "海外旅遊景點推薦"
+    },
+    {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【桌球】2026收穫豐富 林昀儒展望新賽季/愛爾達電視20261227",
-      "note": "球星賽季回顧與未來展望分析"
+      "title": "真的「豪」開心 亞運女將林真豪遞補銅牌/愛爾達電視20261228",
+      "note": "體壇榮譽快訊"
+    },
+    {
+      "author": "愛爾達體育家族 ELTA Sports",
+      "title": "【鷹國人的大哥】台鋼魔鷹即將續約!? 若續留明年挑戰百轟│愛爾達電視20261228",
+      "note": "職棒球星動態分析"
     },
     {
       "author": "NBA",
-      "title": "Cooper Flagg Pays Homage to Kyrie Irving With Smooth Reverse Layup and Signature Celebration 👀",
-      "note": "球星精彩好球精華"
+      "title": "NBA's Nightly Recap | December 27, 2026",
+      "note": "戰術分析與精華"
     },
     {
       "author": "NBA",
-      "title": "Luka Dončić’s UNBELIEVABLE 60-21-10 Comeback vs. Knicks (EXTENDED HIGHLIGHTS) | December 27, 2022",
-      "note": "歷史級個人英雄主義比賽重溫"
+      "title": "The Nembhard brothers shared an NBA court for the first time and had to swap jerseys after 👏",
+      "note": "球星花絮與亮點"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 1,
+  "radar_filtered_out": 0,
   "error_count": 0
 }
