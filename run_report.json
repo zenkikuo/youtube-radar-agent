@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-28T12:55:45.792686+00:00",
+  "run_at": "2026-12-30T11:42:22.560880+00:00",
   "skipped_channels": [
     "詹姆士姆士流官方專屬頻道",
     "營火部落達哥",
@@ -9,46 +9,56 @@
   "channel_pushed": [
     {
       "author": "阿慶師",
-      "title": "【甘丹慶菜喇】不用殺青的【醃蘿蔔】！#蘿蔔 #醃蘿蔔 #冬天 #阿慶師 #台語",
-      "note": "週末備料參考"
+      "title": "冰淇淋加碼繼續送！！全台灣只有我會這樣教！收到年菜怎麼樣保存最不會佔你家冰箱空間｜阿慶師",
+      "note": "年菜備料與冰箱收納指南"
+    },
+    {
+      "author": "阿慶師",
+      "title": "【甘丹慶菜喇】火鍋首選湯底【當歸雞肉爐】！#冬天 #湯 #火鍋 #雞湯 #阿慶師 #台語",
+      "note": "冬令進補暖心鍋物推薦"
     },
     {
       "author": "料理123",
-      "title": "蒜香風味淡菜 | 一鍋到底！鹹香有層次【料理123】",
-      "note": "適合配飯與週末小酌"
+      "title": "南瓜蝦仁烘蛋 | 低卡高蛋白 ！超簡單做法【料理123】",
+      "note": "低卡高顏值早午餐選擇"
+    },
+    {
+      "author": "料理123",
+      "title": "鮮蝦椰菜慕斯【料理123】",
+      "note": "法式餐酒館等級家常菜"
     },
     {
       "author": "小象愛出門",
-      "title": "不要懷疑巨蟹女會煮飯的能力🫪",
-      "note": "年菜採購參考"
+      "title": "被低估的老地方！三峽能玩的有夠多！吃的也超多😍",
+      "note": "三峽一日美食踩點指南"
     },
     {
       "author": "小象愛出門",
-      "title": "一晚8000的大象渡假村值得嗎？",
-      "note": "海外旅遊景點推薦"
+      "title": "吃爆三峽老店！在地人推薦三麵之一！隱藏的神祕披薩？40 元古早味豆花、超強紅糖饅頭、1991 年第一間手搖飲！",
+      "note": "三峽在地老店與隱藏美食全攻略"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "真的「豪」開心 亞運女將林真豪遞補銅牌/愛爾達電視20261228",
-      "note": "體壇榮譽快訊"
+      "title": "中信兄弟不續約五投手 陳柏均曾奪二軍救援王/愛爾達電視20261230",
+      "note": "中華職棒球隊陣容調整分析"
     },
     {
       "author": "愛爾達體育家族 ELTA Sports",
-      "title": "【鷹國人的大哥】台鋼魔鷹即將續約!? 若續留明年挑戰百轟│愛爾達電視20261228",
-      "note": "職棒球星動態分析"
+      "title": "【重磅消息】日職洋聯看愛爾達！六隊賽事場場直播/愛爾達電視20261230",
+      "note": "日職轉播重磅消息速遞"
     },
     {
       "author": "NBA",
-      "title": "NBA's Nightly Recap | December 27, 2026",
-      "note": "戰術分析與精華"
+      "title": "NBA's Nightly Recap | December 29, 2026",
+      "note": "NBA 每日戰況快速總覽"
     },
     {
       "author": "NBA",
-      "title": "The Nembhard brothers shared an NBA court for the first time and had to swap jerseys after 👏",
-      "note": "球星花絮與亮點"
+      "title": "EXTENDED: ROCKETS at LAKERS | FULL GAME HIGHLIGHTS | December 29, 2026",
+      "note": "NBA 火箭對湖人精彩全場精華"
     }
   ],
   "radar_pushed": [],
-  "radar_filtered_out": 0,
+  "radar_filtered_out": 2,
   "error_count": 0
 }
